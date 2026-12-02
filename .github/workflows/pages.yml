@@ -32,6 +32,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/index.html
           cp portfolio.html _site/portfolio.html
+          cp "Kriteesha Roy-resume.pdf" _site/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

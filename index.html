@@ -7,18 +7,18 @@
       name="description"
       content="Resume of Kriteesha Roy, Chartered Accountant specializing in international tax and transfer pricing."
     >
-    <meta name="theme-color" content="#172b3a">
+    <meta name="theme-color" content="#14252d">
     <title>Kriteesha Roy | International Tax &amp; Transfer Pricing</title>
     <style>
       :root {
         color-scheme: light;
-        --ink: #1b2b38;
-        --muted: #596873;
-        --accent: #a76e36;
-        --accent-soft: #f3ece4;
-        --line: #dce2e5;
+        --ink: #182b32;
+        --muted: #64757a;
+        --accent: #317b70;
+        --accent-soft: #e7f1ed;
+        --line: #dfe7e3;
         --paper: #fff;
-        --sidebar: #f5f6f5;
+        --sidebar: #f5f8f6;
       }
 
       * {
@@ -31,17 +31,17 @@
 
       body {
         margin: 0;
-        background: #e9edef;
+        background: #edf2ef;
         color: var(--ink);
-        font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font-family: Inter, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
         font-size: 15px;
-        line-height: 1.65;
+        line-height: 1.7;
       }
 
       a {
         color: inherit;
-        text-decoration-color: #b7c0c5;
-        text-underline-offset: 3px;
+        text-decoration-color: #b4c5bf;
+        text-underline-offset: 4px;
       }
 
       a:hover {
@@ -50,73 +50,132 @@
       }
 
       .resume {
-        max-width: 1100px;
-        margin: 36px auto;
+        max-width: 1160px;
+        margin: 32px auto;
         overflow: hidden;
+        border: 1px solid rgb(24 43 50 / 6%);
+        border-radius: 16px;
         background: var(--paper);
-        box-shadow: 0 16px 55px rgb(23 43 58 / 12%);
+        box-shadow: 0 24px 70px rgb(24 43 50 / 10%);
       }
 
       .hero {
-        padding: 54px 64px 38px;
-        background: var(--ink);
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        align-items: center;
+        padding: 54px 64px 48px;
+        background:
+          radial-gradient(ellipse at 82% 0%, rgb(91 153 130 / 24%), transparent 32rem),
+          var(--ink);
         color: #fff;
-        text-align: center;
+      }
+
+      .hero-copy {
+        max-width: 720px;
+      }
+
+      .eyebrow {
+        margin: 0 0 13px;
+        color: #9ed0bc;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.17em;
+        text-transform: uppercase;
       }
 
       .hero h1 {
         margin: 0;
         font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(2.5rem, 6vw, 4.25rem);
-        font-weight: 400;
-        letter-spacing: 0.13em;
-        line-height: 1.15;
+        font-size: clamp(2.8rem, 6vw, 4.5rem);
+        font-weight: 450;
+        letter-spacing: -0.045em;
+        line-height: 1.08;
       }
 
-      .hero p {
+      .hero-title {
         margin: 14px 0 0;
-        color: #e0c29f;
-        font-size: 0.84rem;
+        color: #c9ddd5;
+        font-size: 0.86rem;
         font-weight: 600;
-        letter-spacing: 0.2em;
+        letter-spacing: 0.13em;
         text-transform: uppercase;
       }
 
-      .hero-rule {
-        width: 74px;
-        height: 2px;
-        margin: 28px auto 0;
-        background: #c28a52;
+      .hero-actions {
+        display: flex;
+        flex: 0 0 auto;
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 46px;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 10px 16px;
+        border: 1px solid rgb(255 255 255 / 38%);
+        border-radius: 7px;
+        color: #fff;
+        font-size: 0.87rem;
+        font-weight: 650;
+        text-decoration: none;
+        transition: background-color 140ms ease, border-color 140ms ease;
+      }
+
+      .button:hover {
+        border-color: #fff;
+        background: rgb(255 255 255 / 9%);
+        color: #fff;
+      }
+
+      .button-primary {
+        border-color: #82b8a4;
+        background: #82b8a4;
+        color: #12282a;
+      }
+
+      .button-primary:hover {
+        border-color: #a4d1bf;
+        background: #a4d1bf;
+        color: #12282a;
+      }
+
+      .button-icon {
+        font-size: 1.05rem;
       }
 
       .layout {
         display: grid;
-        grid-template-columns: minmax(245px, 0.78fr) minmax(0, 1.65fr);
+        grid-template-columns: minmax(250px, 0.72fr) minmax(0, 1.8fr);
       }
 
       aside {
-        padding: 36px 34px 46px;
+        padding: 36px 32px 48px;
         background: var(--sidebar);
       }
 
       main {
         min-width: 0;
-        padding: 36px 48px 52px;
+        padding: 38px 50px 54px;
       }
 
       section + section {
-        margin-top: 31px;
+        margin-top: 34px;
       }
 
       h2 {
         display: flex;
         align-items: center;
-        gap: 12px;
-        margin: 0 0 17px;
+        gap: 10px;
+        margin: 0 0 16px;
         color: var(--ink);
-        font-size: 0.9rem;
-        font-weight: 750;
-        letter-spacing: 0.18em;
+        font-size: 0.82rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
         line-height: 1.3;
         text-transform: uppercase;
       }
@@ -129,11 +188,11 @@
       }
 
       aside h2 {
-        margin-bottom: 14px;
+        margin-bottom: 13px;
       }
 
       aside section + section {
-        padding-top: 23px;
+        padding-top: 22px;
         border-top: 1px solid var(--line);
       }
 
@@ -150,11 +209,12 @@
       }
 
       .contact-list li + li {
-        margin-top: 10px;
+        margin-top: 9px;
       }
 
       .contact-list a {
         overflow-wrap: anywhere;
+        text-decoration: none;
       }
 
       .skill-list li + li {
@@ -204,25 +264,25 @@
 
       .details-list {
         margin-top: 7px;
-        padding-left: 18px;
-        list-style: disc;
+        padding-left: 17px;
+        list-style: "—  ";
       }
 
       .details-list li {
-        padding-left: 2px;
+        padding-left: 4px;
       }
 
       .details-list li + li {
-        margin-top: 5px;
+        margin-top: 6px;
       }
 
       .profile {
-        color: #354651;
-        font-size: 1.02rem;
+        color: #40545a;
+        font-size: 1.04rem;
       }
 
       .role + .role {
-        margin-top: 30px;
+        margin-top: 28px;
         padding-top: 25px;
         border-top: 1px solid var(--line);
       }
@@ -236,7 +296,9 @@
 
       .role h3 {
         margin: 0;
-        font-size: 1.18rem;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.35rem;
+        font-weight: 500;
         line-height: 1.35;
       }
 
@@ -251,7 +313,7 @@
 
       .role-block h4 {
         margin: 0 0 5px;
-        color: #344653;
+        color: #345b54;
         font-size: 0.96rem;
       }
 
@@ -269,36 +331,39 @@
 
       .section-nav {
         display: flex;
-        justify-content: center;
-        gap: 22px;
-        padding: 13px 20px;
-        background: #f8f8f7;
+        justify-content: flex-start;
+        gap: 24px;
+        padding: 15px 32px;
+        background: #fff;
         border-bottom: 1px solid var(--line);
         color: var(--muted);
-        font-size: 0.78rem;
+        font-size: 0.79rem;
       }
 
       .section-nav a {
         text-decoration: none;
       }
 
+      .section-nav a:first-child {
+        color: var(--accent);
+        font-weight: 700;
+      }
+
       @media (max-width: 760px) {
         .resume {
-          margin: 0;
+          margin: 16px;
+          border-radius: 12px;
         }
 
         .hero {
-          padding: 42px 22px 32px;
+          align-items: flex-start;
+          flex-direction: column;
+          padding: 40px 30px 34px;
         }
 
-        .hero h1 {
-          letter-spacing: 0.08em;
-        }
-
-        .hero p {
-          font-size: 0.72rem;
-          letter-spacing: 0.12em;
-          line-height: 1.8;
+        .hero-actions {
+          flex-direction: row;
+          flex-wrap: wrap;
         }
 
         .layout {
@@ -307,7 +372,7 @@
 
         aside,
         main {
-          padding: 30px 26px 36px;
+          padding: 30px 28px 36px;
         }
 
         aside {
@@ -319,14 +384,46 @@
         }
 
         .section-nav {
-          gap: 14px;
+          gap: 10px 18px;
           flex-wrap: wrap;
+          padding-inline: 28px;
         }
       }
 
       @media (max-width: 420px) {
         body {
           font-size: 14px;
+        }
+
+        .resume {
+          margin: 0;
+          border: 0;
+          border-radius: 0;
+        }
+
+        .hero {
+          padding: 34px 22px 28px;
+        }
+
+        .hero-title {
+          font-size: 0.74rem;
+          letter-spacing: 0.1em;
+          line-height: 1.8;
+        }
+
+        .button {
+          min-height: 42px;
+          padding: 9px 12px;
+          font-size: 0.8rem;
+        }
+
+        aside,
+        main {
+          padding: 28px 22px 32px;
+        }
+
+        .section-nav {
+          padding-inline: 22px;
         }
 
         .role-top,
@@ -360,22 +457,28 @@
           max-width: none;
           margin: 0;
           overflow: visible;
+          border: 0;
+          border-radius: 0;
           box-shadow: none;
         }
 
         .hero {
-          padding: 25px 30px 20px;
+          padding: 20px 24px;
         }
 
         .hero h1 {
           font-size: 29pt;
         }
 
-        .hero p {
+        .hero-title {
           font-size: 8pt;
         }
 
         .section-nav {
+          display: none;
+        }
+
+        .hero-actions {
           display: none;
         }
 
@@ -385,7 +488,7 @@
 
         aside,
         main {
-          padding: 22px 19px;
+          padding: 20px 17px;
         }
 
         section,
@@ -404,13 +507,21 @@
   <body>
     <article class="resume">
       <header class="hero">
-        <h1>Kriteesha Roy</h1>
-        <p>Chartered Accountant <span aria-hidden="true">|</span> International Tax and Transfer Pricing</p>
-        <div class="hero-rule" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Professional résumé</p>
+          <h1>Kriteesha Roy</h1>
+          <p class="hero-title">Chartered Accountant <span aria-hidden="true">·</span> International Tax &amp; Transfer Pricing</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="Kriteesha%20Roy-resume.pdf" download="Kriteesha-Roy-Resume.pdf">
+            Download résumé <span class="button-icon" aria-hidden="true">↓</span>
+          </a>
+          <a class="button" href="portfolio.html">View portfolio</a>
+        </div>
       </header>
 
       <nav class="section-nav" aria-label="Resume sections">
-        <a href="portfolio.html">Portfolio highlights</a>
+        <a href="portfolio.html">Portfolio highlights ↗</a>
         <a href="#profile">Profile</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>

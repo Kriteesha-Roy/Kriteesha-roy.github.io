@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Resume of Kriteesha Roy, Chartered Accountant specializing in international tax and transfer pricing."
+    >
+    <meta name="theme-color" content="#172b3a">
+    <title>Kriteesha Roy | International Tax &amp; Transfer Pricing</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #1b2b38;
+        --muted: #596873;
+        --accent: #a76e36;
+        --accent-soft: #f3ece4;
+        --line: #dce2e5;
+        --paper: #fff;
+        --sidebar: #f5f6f5;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: #e9edef;
+        color: var(--ink);
+        font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+      }
+
+      a {
+        color: inherit;
+        text-decoration-color: #b7c0c5;
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        color: var(--accent);
+        text-decoration-color: currentColor;
+      }
+
+      .resume {
+        max-width: 1100px;
+        margin: 36px auto;
+        overflow: hidden;
+        background: var(--paper);
+        box-shadow: 0 16px 55px rgb(23 43 58 / 12%);
+      }
+
+      .hero {
+        padding: 54px 64px 38px;
+        background: var(--ink);
+        color: #fff;
+        text-align: center;
+      }
+
+      .hero h1 {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2.5rem, 6vw, 4.25rem);
+        font-weight: 400;
+        letter-spacing: 0.13em;
+        line-height: 1.15;
+      }
+
+      .hero p {
+        margin: 14px 0 0;
+        color: #e0c29f;
+        font-size: 0.84rem;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+
+      .hero-rule {
+        width: 74px;
+        height: 2px;
+        margin: 28px auto 0;
+        background: #c28a52;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(245px, 0.78fr) minmax(0, 1.65fr);
+      }
+
+      aside {
+        padding: 36px 34px 46px;
+        background: var(--sidebar);
+      }
+
+      main {
+        min-width: 0;
+        padding: 36px 48px 52px;
+      }
+
+      section + section {
+        margin-top: 31px;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 0 0 17px;
+        color: var(--ink);
+        font-size: 0.9rem;
+        font-weight: 750;
+        letter-spacing: 0.18em;
+        line-height: 1.3;
+        text-transform: uppercase;
+      }
+
+      h2::after {
+        height: 1px;
+        flex: 1;
+        background: var(--line);
+        content: "";
+      }
+
+      aside h2 {
+        margin-bottom: 14px;
+      }
+
+      aside section + section {
+        padding-top: 23px;
+        border-top: 1px solid var(--line);
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .contact-list,
+      .plain-list,
+      .details-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .contact-list li + li {
+        margin-top: 10px;
+      }
+
+      .contact-list a {
+        overflow-wrap: anywhere;
+      }
+
+      .skill-list li + li {
+        margin-top: 6px;
+      }
+
+      .education-item,
+      .course-item {
+        margin-top: 15px;
+      }
+
+      .education-item:first-of-type,
+      .course-item:first-of-type {
+        margin-top: 0;
+      }
+
+      .item-heading {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 700;
+      }
+
+      .item-heading time,
+      .date {
+        flex: 0 0 auto;
+        color: var(--muted);
+        font-size: 0.9em;
+        font-weight: 500;
+        text-align: right;
+      }
+
+      .institution {
+        margin-top: 2px;
+        color: var(--muted);
+      }
+
+      .course-item .item-heading {
+        display: block;
+      }
+
+      .course-item .date {
+        display: block;
+        margin-top: 2px;
+        text-align: left;
+      }
+
+      .details-list {
+        margin-top: 7px;
+        padding-left: 18px;
+        list-style: disc;
+      }
+
+      .details-list li {
+        padding-left: 2px;
+      }
+
+      .details-list li + li {
+        margin-top: 5px;
+      }
+
+      .profile {
+        color: #354651;
+        font-size: 1.02rem;
+      }
+
+      .role + .role {
+        margin-top: 30px;
+        padding-top: 25px;
+        border-top: 1px solid var(--line);
+      }
+
+      .role-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: baseline;
+      }
+
+      .role h3 {
+        margin: 0;
+        font-size: 1.18rem;
+        line-height: 1.35;
+      }
+
+      .role .employer {
+        margin-top: 3px;
+        color: var(--muted);
+      }
+
+      .role-block {
+        margin-top: 18px;
+      }
+
+      .role-block h4 {
+        margin: 0 0 5px;
+        color: #344653;
+        font-size: 0.96rem;
+      }
+
+      .role-block .details-list {
+        margin-top: 0;
+      }
+
+      .internship .role-top {
+        margin-bottom: 9px;
+      }
+
+      .internship .details-list {
+        margin-top: 8px;
+      }
+
+      .section-nav {
+        display: flex;
+        justify-content: center;
+        gap: 22px;
+        padding: 13px 20px;
+        background: #f8f8f7;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .section-nav a {
+        text-decoration: none;
+      }
+
+      @media (max-width: 760px) {
+        .resume {
+          margin: 0;
+        }
+
+        .hero {
+          padding: 42px 22px 32px;
+        }
+
+        .hero h1 {
+          letter-spacing: 0.08em;
+        }
+
+        .hero p {
+          font-size: 0.72rem;
+          letter-spacing: 0.12em;
+          line-height: 1.8;
+        }
+
+        .layout {
+          grid-template-columns: 1fr;
+        }
+
+        aside,
+        main {
+          padding: 30px 26px 36px;
+        }
+
+        aside {
+          order: 2;
+        }
+
+        main {
+          order: 1;
+        }
+
+        .section-nav {
+          gap: 14px;
+          flex-wrap: wrap;
+        }
+      }
+
+      @media (max-width: 420px) {
+        body {
+          font-size: 14px;
+        }
+
+        .role-top,
+        .item-heading {
+          flex-wrap: wrap;
+          gap: 2px 10px;
+        }
+
+        .role-top .date,
+        .item-heading time {
+          text-align: left;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 12mm;
+        }
+
+        body {
+          background: #fff;
+          color: #222;
+          font-size: 9.5pt;
+          line-height: 1.45;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+
+        .resume {
+          max-width: none;
+          margin: 0;
+          overflow: visible;
+          box-shadow: none;
+        }
+
+        .hero {
+          padding: 25px 30px 20px;
+        }
+
+        .hero h1 {
+          font-size: 29pt;
+        }
+
+        .hero p {
+          font-size: 8pt;
+        }
+
+        .section-nav {
+          display: none;
+        }
+
+        .layout {
+          grid-template-columns: 34% 66%;
+        }
+
+        aside,
+        main {
+          padding: 22px 19px;
+        }
+
+        section,
+        .role,
+        .education-item,
+        .course-item {
+          break-inside: avoid;
+        }
+
+        a {
+          text-decoration: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="resume">
+      <header class="hero">
+        <h1>Kriteesha Roy</h1>
+        <p>Chartered Accountant <span aria-hidden="true">|</span> International Tax and Transfer Pricing</p>
+        <div class="hero-rule" aria-hidden="true"></div>
+      </header>
+
+      <nav class="section-nav" aria-label="Resume sections">
+        <a href="#profile">Profile</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#courses">Courses</a>
+        <a href="#internship">Internship</a>
+      </nav>
+
+      <div class="layout">
+        <aside>
+          <section aria-labelledby="contact">
+            <h2 id="contact">Contact</h2>
+            <ul class="contact-list">
+              <li><a href="tel:+918338943639">+91 833-894-3639</a></li>
+              <li><a href="mailto:roykriteesha@gmail.com">roykriteesha@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/kriteesharoy/">linkedin.com/in/kriteesharoy</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="skills">
+            <h2 id="skills">Skills</h2>
+            <ul class="plain-list skill-list">
+              <li>MS Office Suite</li>
+              <li>Oracle Fusion and TRCS</li>
+              <li>Lucid Chart</li>
+              <li>Strong communication</li>
+              <li>Working with cross-functional teams</li>
+            </ul>
+          </section>
+
+          <section id="education" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <div class="education-item">
+              <div class="item-heading"><span>Chartered Accountant</span><time datetime="2022-05">May 2022</time></div>
+              <p class="institution">ICAI</p>
+            </div>
+            <div class="education-item">
+              <div class="item-heading"><span>B.Com (Accounting &amp; Finance)</span><time datetime="2017-08">August 2017</time></div>
+              <p class="institution">IGNOU</p>
+            </div>
+            <div class="education-item">
+              <div class="item-heading"><span>Higher Secondary</span><time datetime="2010-03">March 2010</time></div>
+              <p class="institution">St. Joseph’s Convent Hr. Sec. School, Sambalpur (ISC Board)</p>
+            </div>
+            <div class="education-item">
+              <div class="item-heading"><span>Secondary</span><time datetime="2008-03">March 2008</time></div>
+              <p class="institution">St. Joseph’s Convent Hr. Sec. School, Sambalpur (I.C.S.E Board)</p>
+            </div>
+          </section>
+
+          <section id="courses" aria-labelledby="courses-heading">
+            <h2 id="courses-heading">Courses</h2>
+            <div class="course-item">
+              <div class="item-heading">Advanced Diploma in International Taxation</div>
+              <span class="date">Pursuing</span>
+              <p class="institution">Chartered Institute of Taxation, UK</p>
+            </div>
+            <div class="course-item">
+              <div class="item-heading">Transfer Pricing Masterclass</div>
+              <span class="date">Aug–Sept 2022</span>
+              <p class="institution">Thinking Bridge</p>
+              <ul class="details-list">
+                <li>Calculation of Arm’s Length Price of international transactions between associated enterprises.</li>
+                <li>Preparation of Form 3CEB.</li>
+                <li>Insight into advance pricing agreements and mutual agreement procedure.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="internship" aria-labelledby="internship-heading">
+            <h2 id="internship-heading">Internship</h2>
+            <div class="internship">
+              <div class="item-heading">
+                <span>CA Durgesh Singh</span>
+                <time datetime="2021-12">Dec 2021–Mar 2022</time>
+              </div>
+              <ul class="details-list">
+                <li>Designed a student-friendly booklet incorporating amendments in the Finance Act, 2021 for CA Final direct tax.</li>
+                <li>Framed probable solutions for CA Final Direct Tax and International Tax question papers for the December 2021 examination for discussion.</li>
+              </ul>
+            </div>
+          </section>
+        </aside>
+
+        <main>
+          <section id="profile" aria-labelledby="profile-heading">
+            <h2 id="profile-heading">Profile</h2>
+            <p class="profile">
+              With one year of post-qualification experience in transfer pricing compliance and documentation and international tax advisory, I have collaborated on timely Country-by-Country Report filings and worked closely with a global tax team on transfer pricing documentation, direct tax compliance, and other tax advisory assignments.
+            </p>
+          </section>
+
+          <section id="experience" aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Work Experience</h2>
+            <article class="role">
+              <div class="role-top">
+                <h3>Assistant Manager</h3>
+                <time class="date" datetime="2022-09">Sept 2022–Present</time>
+              </div>
+              <p class="employer">Finteger Business Solutions LLP</p>
+
+              <div class="role-block">
+                <h4>Country-by-Country Report and notification</h4>
+                <ul class="details-list">
+                  <li>Facilitated timely filing of CbCR for FY 21 for an MNE headquartered in KSA, engaged in power generation and water desalination, with operations in 12 countries across Asia, the Middle East, and Africa, comprising 185+ constituent entities, by compiling and verifying data points.</li>
+                  <li>Ensured timely submission of CbC notifications in 6+ jurisdictions for constituent entities by closely monitoring deadlines.</li>
+                </ul>
+              </div>
+
+              <div class="role-block">
+                <h4>Transfer Pricing Documentation</h4>
+                <ul class="details-list">
+                  <li>Ensured timely filing of disclosure forms for 20+ entities by identifying and reconciling related-party transactions across 6 jurisdictions in Asia and the Middle East.</li>
+                  <li>Contributed to preparation of local files for 35+ entities in accordance with OECD TP guidelines.</li>
+                </ul>
+              </div>
+
+              <div class="role-block">
+                <h4>Tax Advisory and other compliances</h4>
+                <ul class="details-list">
+                  <li>Assisted in drafting an opinion on a transaction structuring assignment, resulting in estimated tax savings of approximately USD 200,000 for the client.</li>
+                  <li>Supported drafting a tax memorandum on beneficial ownership of interest, with focused research based on OECD and UN Model tax conventions.</li>
+                  <li>Conducted monthly analysis of payment reports to determine transaction nature and applicable rates under KSA domestic tax law and respective DTAAs, and reviewed withholding tax returns.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="role">
+              <div class="role-top">
+                <h3>Articled Assistant</h3>
+                <time class="date">2013–2016</time>
+              </div>
+              <p class="employer">P.A and Associates, Sambalpur</p>
+
+              <div class="role-block">
+                <h4>Taxation</h4>
+                <ul class="details-list">
+                  <li>Prepared and filed 50+ income tax returns for companies, partnership firms, and individuals.</li>
+                  <li>Assisted clients with tax planning and tax management advisory.</li>
+                  <li>Assisted in preparing an appeal before ITAT for an order under section 143(3) in assessment proceedings of a public sector undertaking.</li>
+                </ul>
+              </div>
+
+              <div class="role-block">
+                <h4>Auditing</h4>
+                <ul class="details-list">
+                  <li>Handled 40+ tax audit assignments for companies, partnership firms, and individuals.</li>
+                  <li>Integral team member of a concurrent audit team at a bank branch with advances of INR 50 crores; identified potential non-performing assets worth INR 4 crores and coordinated timely realization of advances.</li>
+                </ul>
+              </div>
+            </article>
+          </section>
+        </main>
+      </div>
+    </article>
+  </body>
+</html>
